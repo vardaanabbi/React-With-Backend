@@ -1,2 +1,4 @@
 handling dotnv files and getting variables from there . It varies according to frmework and library like for vite , it is fetched using import.meta.env.variable-name . 
 als mostimportantly , name of variables have rules for naming . If you are using create-reat-app then names should start by REACT_APP_<VAR-NAME> , for vite , name should start with VITE_APP_<VAR-NAME> .  
+
+Another good practice which is folwed in all prod gade projects : that is to maintainb a folder named config inside which we have a config file under which we convert varibles from env in string format and ecxport the object with key - val pairs because sometimes env variables does not load properly and can crash the app . So , ythi is done to avoid this .   
