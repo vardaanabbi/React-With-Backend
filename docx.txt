@@ -1,0 +1,2 @@
+handling dotnv files and getting variables from there . It varies according to frmework and library like for vite , it is fetched using import.meta.env.variable-name . 
+als mostimportantly , name of variables have rules for naming . If you are using create-reat-app then names should start by REACT_APP_<VAR-NAME> , for vite , name should start with VITE_APP_<VAR-NAME> .  
