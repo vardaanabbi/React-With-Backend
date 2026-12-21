@@ -5,6 +5,8 @@ import {login ,logout} from "./Features/authSlice.js"
 import { Outlet } from "react-router-dom"
 
 const [loading , setLoading]  = useState(true)
+const dispatch = useDispatch()
+
 useEffect(
   () => {
     authservice.getCurrentUser()
