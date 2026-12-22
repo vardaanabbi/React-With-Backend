@@ -2,7 +2,6 @@ import React, { useId } from 'react'
 
 // function needs to be wrapped inside fowardRef hook . 
 
-
 const Input = React.forwardRef(function Input(
    { label , type = "text" , className = " " , ...props } , ref 
 ) {
